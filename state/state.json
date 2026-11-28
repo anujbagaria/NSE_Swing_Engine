@@ -1,39 +1,39 @@
 {
   "schema_version": 2,
   "capital": 100000.0,
-  "last_saturday_run": "2026-11-14T09:11:17.874816+00:00",
+  "last_saturday_run": "2026-11-28T10:41:18.648799+00:00",
   "last_monday_run": "2026-11-23T09:22:25.378761+00:00",
   "open_positions": [],
   "active_advisories": [
     {
-      "ticker": "ITBEES.NS",
-      "side": "buy",
-      "action": "place_gtt",
-      "trigger_price": 35.599998474121094,
-      "limit_price": 35.599998474121094,
-      "stop_price": 28.99199867248535,
-      "target_price": 0.0,
-      "quantity": 151,
-      "regime": "neutral",
-      "atr": 2.2026666005452475,
-      "channel_as_of": "2026-11-09",
-      "created_at": "2026-11-14T09:11:17.874688+00:00",
-      "rationale": "Rotate IN: ITBEES.NS entered top 2 (momentum +16.0%, passed cash gate). Buy ~151 @ 35.60; place sell-GTT stop 28.99 (3.0xATR)."
-    },
-    {
       "ticker": "BANKBEES.NS",
       "side": "buy",
       "action": "place_gtt",
-      "trigger_price": 630.0,
-      "limit_price": 630.0,
-      "stop_price": 569.9520141601563,
+      "trigger_price": 653.239990234375,
+      "limit_price": 653.239990234375,
+      "stop_price": 582.9599853515625,
       "target_price": 0.0,
-      "quantity": 16,
+      "quantity": 14,
       "regime": "neutral",
-      "atr": 20.015995279947916,
-      "channel_as_of": "2026-11-09",
-      "created_at": "2026-11-14T09:11:17.874688+00:00",
-      "rationale": "Rotate IN: BANKBEES.NS entered top 2 (momentum +13.8%, passed cash gate). Buy ~16 @ 630.00; place sell-GTT stop 569.95 (3.0xATR)."
+      "atr": 23.426668294270833,
+      "channel_as_of": "2026-11-23",
+      "created_at": "2026-11-28T10:41:18.648665+00:00",
+      "rationale": "Rotate IN: BANKBEES.NS entered top 2 (momentum +16.4%, passed cash gate). Buy ~14 @ 653.24; place sell-GTT stop 582.96 (3.0xATR)."
+    },
+    {
+      "ticker": "ITBEES.NS",
+      "side": "buy",
+      "action": "place_gtt",
+      "trigger_price": 36.54999923706055,
+      "limit_price": 36.54999923706055,
+      "stop_price": 29.88599891662598,
+      "target_price": 0.0,
+      "quantity": 150,
+      "regime": "neutral",
+      "atr": 2.2213334401448566,
+      "channel_as_of": "2026-11-23",
+      "created_at": "2026-11-28T10:41:18.648665+00:00",
+      "rationale": "Rotate IN: ITBEES.NS entered top 2 (momentum +13.3%, passed cash gate). Buy ~150 @ 36.55; place sell-GTT stop 29.89 (3.0xATR)."
     }
   ]
 }
